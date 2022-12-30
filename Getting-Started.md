@@ -7,8 +7,6 @@ _Juice is build with deno 🦕_
 ```bash
 deno install --allow-read --allow-env --allow-write --import-map=https://denopkg.com/Atticus64/juice@main/import_map.json -n juice --no-check https://denopkg.com/Atticus64/juice@main/src/main.ts
 ```
-* This installation method possibly will fail
-
 2. Create juice.json config file in the same directory of juice binary or in $HOME/config/ dir
 3. Paste the path of settings.json file of Windows Terminal in the config key of juice.json
  * like this:
